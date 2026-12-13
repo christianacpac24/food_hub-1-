@@ -5,7 +5,7 @@
 
 ## 🌐 Live Website
 
-👉 **https://food-hub-sable.vercel.app**
+👉 **https://foodhub-1-seven.vercel.app/**
 
 ## 🔑 Demo Accounts
 
